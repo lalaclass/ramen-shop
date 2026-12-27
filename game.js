@@ -325,7 +325,7 @@ $('helpBtn').onclick = () => manual(false);
 function goHome() {
   rid++; stopCook(); running = busy = open = false; $('home').hidden = false; $('modal').hidden = true; drawTime();
   $('home').innerHTML = `<div class="street"><h1 class="sr">${TITLE}</h1><button id="open" aria-label="장사 시작"></button>
-    <div class="street-toys">${save.toys.map(toyArt).join('')}</div></div>`;
+    <div class="street-toys">${save.toys.map(toyArt).join('')}</div></div><p class="homeFoot">제작 : 김정이 선생님 💕 © 2026 LALA CLASS</p>`;
   $('open').onclick = () => manual(true);
 }
 $('homeBtn').onclick = () => {
